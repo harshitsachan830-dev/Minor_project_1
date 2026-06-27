@@ -1,17 +1,18 @@
-# Minor Project 1
+# 🩺 Breast Cancer Prediction Using Machine Learning
 
-## Project Overview
-This repository contains the implementation of my Minor Project using Python and Jupyter Notebook.
+## 📌 Project Overview
 
-## Problem Statement
-Develop a machine learning solution by performing data preprocessing, analysis, model training, and evaluation.
+This project predicts whether a breast tumor is **Benign** or **Malignant** using Machine Learning techniques.
 
-## Dataset
-This project uses a dataset loaded directly inside the Jupyter Notebook. Therefore, no external dataset file is included.
+The project demonstrates the complete Machine Learning workflow including data preprocessing, exploratory data analysis (EDA), model training, evaluation, and prediction.
 
-## Repository Structure
+---
 
+## 📂 Repository Structure
+
+```
 Minor_project_1/
+│
 ├── data/
 ├── model/
 ├── notebook/
@@ -19,25 +20,75 @@ Minor_project_1/
 ├── results/
 ├── README.md
 └── .gitignore
+```
 
-## Technologies Used
+---
+
+## 📊 Dataset
+
+The project uses the **Breast Cancer Wisconsin Diagnostic Dataset** available directly through Scikit-learn.
+
+- Samples: **569**
+- Features: **30**
+- Classes:
+  - Benign
+  - Malignant
+
+Dataset Loader:
+
+```python
+from sklearn.datasets import load_breast_cancer
+```
+
+---
+
+## 🛠 Technologies Used
+
 - Python
 - Jupyter Notebook
 - NumPy
 - Pandas
 - Matplotlib
+- Seaborn
 - Scikit-learn
 
-## Methodology
-1. Data Loading
+---
+
+## 🔬 Methodology
+
+1. Load Dataset
 2. Data Preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Model Training
-5. Model Evaluation
-6. Prediction
+3. Exploratory Data Analysis
+4. Feature Analysis
+5. Model Training
+6. Model Evaluation
+7. Prediction
 
-## Results
-All graphs, evaluation metrics, and outputs are generated directly within the notebook.
+---
 
-## Conclusion
-This project demonstrates an end-to-end machine learning workflow from data preprocessing to model evaluation.
+## 📈 Results
+
+The notebook generates:
+
+- Correlation Heatmap
+- Histograms
+- Pair Plot
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
+
+---
+
+## 🎯 Conclusion
+
+This project demonstrates an end-to-end Machine Learning classification pipeline for breast cancer prediction using the built-in Scikit-learn dataset.
+
+It showcases data preprocessing, visualization, model training, evaluation, and prediction within a single Jupyter Notebook.
+
+---
+
+## 👨‍💻 Author
+
+**Harshit Sachan**
+
+B.Tech CSE (AI & ML)
